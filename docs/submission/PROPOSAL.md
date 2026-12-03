@@ -32,6 +32,8 @@ The fan now has something specific to watch: who closes the shooting lane when p
 
 The same care applies to other metrics: peak speed measures a burst, distance also reflects ice time and recovery skating, and pass totals alone cannot prove chance creation.
 
+A correct call shows a green banner with the points won. A miss shows a red banner and marks the fan's pick, with the right answer in green.
+
 ![Actual blocked-shot reveal](assets/mobile-learning.png)
 
 ## 6. How data powers the experience
@@ -62,7 +64,7 @@ These channels are proposed integrations. For streaming, the operator must accou
 
 The prototype includes a plain JavaScript frontend, a persistent Node LAN server, and deployment code for a Cloudflare Worker with a SQLite Durable Object. The same rules power the shared server and local rehearsal. A protected host controls each stage and loads period packs.
 
-On 14 November, all 10 Head-to-Head automated tests passed. The LAN integration test passed with three independent clients, both rounds, published standings, restart recovery, host protection, a single draw from two tied leaders and private claim verification.
+On 3 December, all 10 Head-to-Head automated tests passed. The LAN integration test passed with three independent clients, both rounds, published standings, restart recovery, host protection, a single draw from two tied leaders and private claim verification.
 
 The public demo remains a same-browser rehearsal. Public shared hosting, authorised data integration, stadium network testing and age-group user research remain before a real event. There is no measured audience traction or demonstrated learning gain yet.
 

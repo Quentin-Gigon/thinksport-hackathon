@@ -12,7 +12,7 @@ Open these three links in tabs in the **same browser profile**:
 
 The public demo starts with the first break open. If it has already been played, use **Start a fresh rehearsal**, then **Confirm** in the host tab. That resets this browser's rehearsal.
 
-In the fan tab, tap **Play the five calls**, choose a jersey and lock the call. Read the numbers and **Why it matters**. Continue through all five. Try the optional **Power Play** once: correct calls award 200 points instead of 100, while misses stay at zero.
+In the fan tab, tap **Play the five calls**, choose a jersey and lock the call. A green banner means a correct call and shows the points won; a red banner means a miss. Read the numbers and **Why it matters**. Continue through all five. Try the optional **Power Play** once: correct calls award 200 points instead of 100, while misses stay at zero.
 
 In the host tab, choose **Close round 1 & show leaders**, then **Confirm**. Look at the scoreboard. Next choose **Open second intermission**, then **Confirm**. Return to the fan tab: the same entry continues into five period-two calls.
 
